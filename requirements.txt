@@ -1,0 +1,18 @@
+# PDF parsing
+pdfplumber
+
+# Embeddings — sentence transformer model runs locally, no API key needed
+sentence-transformers
+
+# Vector store — local persistent database for storing and searching embeddings
+chromadb
+
+# LLM API client — free Groq API for query rewriting and answer generation
+groq
+
+# Web UI — converts app.py into a browser-based interface
+streamlit
+
+# Jupyter notebook support — needed to run the day-by-day exploration notebooks
+jupyter
+ipykernel
